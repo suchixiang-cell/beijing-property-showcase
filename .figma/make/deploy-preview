@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+
+npm run build
+exec figma make deploy-preview --build-dir dist
