@@ -1,0 +1,10 @@
+{
+  "description": "An imported project setup workspace for preparing, verifying, and previewing deployments, helping teams catch configuration issues before release.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
